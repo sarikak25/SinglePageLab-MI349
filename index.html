@@ -9,7 +9,6 @@
       ingredient chips (Chicken, Salmon, Beef, Lemon, Garlic), a 'Surprise Me' random pairing 
       button, and an aria-live status banner."
 -->
-      
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,7 +39,7 @@
             </form>
 
             <!-- Quick-Pick Ingredient Chips for Immediate Usability -->
-            <div class="quick-picks" aria-label="Popular Ingredients">
+            <div class="quick-picks" role="group" aria-label="Popular Ingredients">
                 <span class="quick-label">Try:</span>
                 <button type="button" class="chip" data-ingredient="Chicken">Chicken</button>
                 <button type="button" class="chip" data-ingredient="Salmon">Salmon</button>
@@ -60,7 +59,7 @@
             <!-- Meal Card (TheMealDB API) -->
             <article class="menu-card" id="meal-card">
                 <div class="course-header">
-                    <span class="course-label">Course I &bull; The Entr&eacute;e</span>
+                    <h2 class="course-label">Course I &bull; The Entr&eacute;e</h2>
                 </div>
                 <div id="meal-content" class="card-body">
                     <p class="placeholder-text">Loading tonight's entr&eacute;e...</p>
@@ -70,7 +69,7 @@
             <!-- Drink Card (TheCocktailDB API) -->
             <article class="menu-card" id="drink-card">
                 <div class="course-header">
-                    <span class="course-label">Course II &bull; The Pour</span>
+                    <h2 class="course-label">Course II &bull; The Pour</h2>
                 </div>
                 <div id="drink-content" class="card-body">
                     <p class="placeholder-text">Loading tonight's beverage pairing...</p>
